@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="660 660 504 504" width="504" height="504" fill="none"><g>
+<rect width="448.025" height="448.025" transform="translate(687.987 687.988)" fill="#496D21" />
+<path d="M806.527 691.721H687.987V1136.01H806.527" stroke-width="42.9357" stroke="#90C85B" />
+<path d="M1017.47 691.721H1136.01V1136.01H1017.47" stroke-width="42.9357" stroke="#90C85B" />
+<g>
+<g filter="url(#code-green-filter3_i_1348_6)">
+<path d="M911.085 770.126C941.299 770.126 967.775 786.123 982.511 810.107H1015.8V834.557C1028.76 840.574 1037.74 853.702 1037.74 868.931V887.589C1037.74 898.542 1045.21 908.79 1055.71 912.01C1057.05 912.369 1057.05 913.88 1055.71 914.239C1045.17 917.474 1037.8 927.46 1037.74 938.473V957.318C1037.74 972.547 1028.76 985.674 1015.8 991.691V1019.53H981.306C966.359 1042.46 940.492 1057.61 911.085 1057.61C881.678 1057.61 855.81 1042.46 840.863 1019.53H806.372V991.238C793.921 985.032 785.366 972.175 785.366 957.318V938.473C785.307 927.46 777.942 917.474 767.396 914.239C766.057 913.88 766.057 912.369 767.396 912.01C777.895 908.79 785.366 898.542 785.366 887.589V868.931C785.366 854.073 793.921 841.216 806.372 835.01V810.107H839.658C854.394 786.122 880.871 770.126 911.085 770.126Z" fill="url(#code-green-paint5_linear_1348_6)" />
+</g>
+</g>
+</g>
+<defs><filter id="code-green-filter3_i_1348_6" x="766.392" y="732.421" width="290.327" height="325.191" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+<feOffset dy="-37.7049" />
+<feGaussianBlur stdDeviation="28.2787" />
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1" />
+<feColorMatrix type="matrix" values="0 0 0 0 0.647059 0 0 0 0 0.733333 0 0 0 0 0.988235 0 0 0 1 0" />
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_1348_6" />
+</filter>
+<linearGradient id="code-green-paint5_linear_1348_6" x1="911.555" y1="1057.61" x2="911.555" y2="726.058" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3F1D8" />
+<stop offset="0.33" stop-color="#C8E4B0" />
+<stop offset="0.66" stop-color="#83C040" />
+<stop offset="1" stop-color="#496D21" />
+</linearGradient>
+</defs></svg>
